@@ -1,0 +1,12 @@
+graph TD
+    K[onEnterProcess] --> K1[显示 MainGamePresenter]
+    K1 --> K2[显示 CommonUIPresenter]
+    K2 --> K3[隐藏 CSS Splash Screen]
+    K3 --> K4[异步加载音效]
+    K4 --> K5[启动心跳 每30秒]
+
+    classDef entry fill:#7aa2f7,stroke:#3d59a1,color:#1a1b26,font-weight:bold
+    classDef process fill:#bb9af7,stroke:#7c3aed,color:#1a1b26
+
+    class K entry
+    class K1,K2,K3,K4,K5 process

@@ -1,0 +1,19 @@
+graph TD
+    I[onEnterProcess] --> I1[连接 CentSocket]
+    I1 --> I2[获取游戏服务器列表]
+    I2 --> I3[断开 CentSocket]
+    I3 --> I4[连接 GameSocket]
+    I4 --> I5[发送认证消息]
+    I5 --> I6{5个登录消息<br/>全部到达?}
+    I6 -->|否| I6
+    I6 -->|是| J([完成登录])
+
+    classDef entry fill:#7aa2f7,stroke:#3d59a1,color:#1a1b26,font-weight:bold
+    classDef process fill:#bb9af7,stroke:#7c3aed,color:#1a1b26
+    classDef decision fill:#f7768e,stroke:#d20f39,color:#1a1b26
+    classDef done fill:#9ece6a,stroke:#40a02b,color:#1a1b26,font-weight:bold
+
+    class I entry
+    class I1,I2,I3,I4,I5 process
+    class I6 decision
+    class J done

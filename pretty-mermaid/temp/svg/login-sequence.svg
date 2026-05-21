@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 677.725 674" width="677.725" height="674" style="--bg:#1a1b26;--fg:#a9b1d6;--line:#3d59a1;--accent:#7aa2f7;--muted:#565f89;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 30%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="seq-arrow" markerWidth="8" markerHeight="4.8" refX="8" refY="2.4" orient="auto-start-reverse">
+    <polygon points="0 0, 8 2.4, 0 4.8" fill="var(--_arrow)" />
+  </marker>
+  <marker id="seq-arrow-open" markerWidth="8" markerHeight="4.8" refX="8" refY="2.4" orient="auto-start-reverse">
+    <polyline points="0 0, 8 2.4, 0 4.8" fill="none" stroke="var(--_arrow)" stroke-width="1" />
+  </marker>
+</defs>
+<rect x="72.77499999999999" y="78" width="338.5" height="140" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+<rect x="72.77499999999999" y="78" width="175.5" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="78.77499999999999" y="87" dy="0.35em" font-size="11" font-weight="600" fill="var(--_text-sec)">rect [rgb(200, 220, 255)]</text>
+<rect x="72.77499999999999" y="226" width="574.95" height="300" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+<rect x="72.77499999999999" y="226" width="175.5" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="78.77499999999999" y="235" dy="0.35em" font-size="11" font-weight="600" fill="var(--_text-sec)">rect [rgb(200, 220, 255)]</text>
+<rect x="72.77499999999999" y="534" width="102.05000000000001" height="60" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+<rect x="72.77499999999999" y="534" width="175.5" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="78.77499999999999" y="543" dy="0.35em" font-size="11" font-weight="600" fill="var(--_text-sec)">rect [rgb(200, 220, 255)]</text>
+<line x1="123.8" y1="70" x2="123.8" y2="644" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line x1="303.05" y1="70" x2="303.05" y2="644" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line x1="539.5" y1="70" x2="539.5" y2="644" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line x1="123.8" y1="118" x2="303.05" y2="118" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#seq-arrow)" />
+<text x="213.425" y="112" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">连接中心服</text>
+<line x1="303.05" y1="158" x2="123.8" y2="158" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+<text x="213.425" y="152" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">返回游戏服务器列表</text>
+<line x1="123.8" y1="198" x2="303.05" y2="198" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#seq-arrow)" />
+<text x="213.425" y="192" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">断开连接</text>
+<line x1="123.8" y1="266" x2="539.5" y2="266" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="260" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">连接游戏服</text>
+<line x1="123.8" y1="306" x2="539.5" y2="306" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="300" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">发送认证消息</text>
+<line x1="539.5" y1="346" x2="123.8" y2="346" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="340" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">① AuthenRes (认证响应)</text>
+<line x1="539.5" y1="386" x2="123.8" y2="386" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="380" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">② SlotEnterGameNotice (进入游戏)</text>
+<line x1="539.5" y1="426" x2="123.8" y2="426" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="420" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">③ JpNoticeInfo (JP信息)</text>
+<line x1="539.5" y1="466" x2="123.8" y2="466" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="460" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">④ BaseInfoBase (基础信息)</text>
+<line x1="539.5" y1="506" x2="123.8" y2="506" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+<text x="331.65" y="500" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-muted)">⑤ BaseInfoNotice (扩展信息)</text>
+<polyline points="123.8,574 153.8,574 153.8,594 123.8,594" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#seq-arrow)" />
+<text x="159.8" y="584" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">StateTransitionCmd(&#39;goToGame&#39;)</text>
+<rect x="153.425" y="74" width="120" height="27" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+<polygon points="267.425,74 273.425,80 267.425,80" fill="var(--_inner-stroke)" />
+<text x="213.425" y="87.5" text-anchor="middle" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">第一阶段 — 获取服务器列表</text>
+<rect x="271.65" y="202" width="120" height="27" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+<polygon points="385.65,202 391.65,208 385.65,208" fill="var(--_inner-stroke)" />
+<text x="331.65" y="215.5" text-anchor="middle" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">第二阶段 — 认证与登录</text>
+<rect x="63.8" y="510" width="120" height="27" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+<polygon points="177.8,510 183.8,516 177.8,516" fill="var(--_inner-stroke)" />
+<text x="123.8" y="523.5" text-anchor="middle" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">第三阶段 — 状态转换</text>
+<rect x="30" y="510" width="187.6" height="27" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+<polygon points="211.6,510 217.6,516 211.6,516" fill="var(--_inner-stroke)" />
+<text x="123.8" y="523.5" text-anchor="middle" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">5个消息全部到达&lt;br/&gt;isLoggedIn = true</text>
+<rect x="82.77499999999999" y="30" width="82.05000000000001" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="123.8" y="50" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="var(--_text)">🖥️ 客户端</text>
+<rect x="204.825" y="30" width="196.45000000000002" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="303.05" y="50" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="var(--_text)">🌐 CentSocket&lt;br/&gt;(中心服)</text>
+<rect x="441.275" y="30" width="196.45000000000002" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="539.5" y="50" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="var(--_text)">🎮 GameSocket&lt;br/&gt;(游戏服)</text>
+</svg>

@@ -1,0 +1,12 @@
+graph TD
+    G[onEnterProcess] --> G1[1. loadNecessaryAssets]
+    G1 --> G2[2. loadURLQueryStringParams]
+    G2 --> G3[3. loadLanguage]
+    G3 --> G4[4. loadAssets]
+    G4 --> G5[5. AudioMgr 初始化]
+
+    classDef entry fill:#7aa2f7,stroke:#3d59a1,color:#1a1b26,font-weight:bold
+    classDef process fill:#bb9af7,stroke:#7c3aed,color:#1a1b26
+
+    class G entry
+    class G1,G2,G3,G4,G5 process

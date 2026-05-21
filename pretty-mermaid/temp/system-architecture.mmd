@@ -1,0 +1,77 @@
+graph TB
+    %% ── 入口层 ──
+    subgraph Entry["🏗️ 入口层"]
+        Main[Main.ts]
+    end
+
+    %% ── 状态机层 ──
+    subgraph FSM_Layer["⚙️ 状态机层"]
+        FSM[FSM StateMachine]
+        LS[LaunchState]
+        LogS[LoginState]
+        GS[GameState]
+    end
+
+    %% ── 事件层 ──
+    subgraph Event_Layer["📡 事件层"]
+        EBus[appEventBus]
+        AE[AppEventType]
+        CE[CommonEventType]
+        GE[GameEventType]
+    end
+
+    %% ── UI层 ──
+    subgraph UI_Layer["🖥️ UI层"]
+        UISys[UISys]
+        MainGP[MainGamePresenter]
+        CommonUI[CommonUIPresenter]
+    end
+
+    %% ── 网络层 ──
+    subgraph Net_Layer["🌐 网络层"]
+        NM[NetMgr]
+        CS[CentSocket]
+        GS2[GameSocket]
+    end
+
+    %% ── 数据层 ──
+    subgraph Data_Layer["💾 数据层"]
+        UI[UserInfo]
+        Model[消息模型]
+    end
+
+    %% ── 连接 ──
+    Main --> FSM
+    FSM --> LS
+    FSM --> LogS
+    FSM --> GS
+
+    LS --> EBus
+    LogS --> EBus
+    GS --> EBus
+
+    EBus --> UISys
+    UISys --> MainGP
+    UISys --> CommonUI
+
+    LogS --> NM
+    NM --> CS
+    NM --> GS2
+
+    NM --> UI
+    UI --> Model
+
+    %% ── 样式 ──
+    classDef entry fill:#7aa2f7,stroke:#3d59a1,color:#1a1b26,font-weight:bold
+    classDef fsm fill:#bb9af7,stroke:#7c3aed,color:#1a1b26
+    classDef event fill:#9ece6a,stroke:#40a02b,color:#1a1b26
+    classDef ui fill:#e0af68,stroke:#b8860b,color:#1a1b26
+    classDef net fill:#f7768e,stroke:#d20f39,color:#1a1b26
+    classDef data fill:#7dcfff,stroke:#0077b6,color:#1a1b26
+
+    class Main entry
+    class FSM,LS,LogS,GS fsm
+    class EBus,AE,CE,GE event
+    class UISys,MainGP,CommonUI ui
+    class NM,CS,GS2 net
+    class UI,Model data

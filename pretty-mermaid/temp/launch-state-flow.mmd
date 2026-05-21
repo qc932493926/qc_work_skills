@@ -1,0 +1,39 @@
+graph TD
+    %% ── 主流程（严格顺序） ──
+    A[onEnterProcess] --> B[Step1: await<br/>loadNecessaryAssets]
+    B --> C[Step2: 同步<br/>loadURLQueryStringParams]
+    C --> D[Step3: 同步<br/>loadLanguage]
+    D --> E[Step4: await<br/>loadAssets]
+    E --> F[Step5: 同步<br/>AudioMgr 初始化]
+    F --> G[延迟20ms<br/>goToLogin]
+
+    %% ── Step1 展开 ──
+    B --> B1[加载版本号]
+    B --> B2[加载 AlertDialog]
+    B --> B3[加载 ConfirmDialog]
+
+    %% ── Step2 展开 ──
+    C --> C1[解析 URL 参数]
+    C1 --> C2[centIP / centPort]
+    C1 --> C3[userId / token]
+    C1 --> C4[language / vipType]
+
+    %% ── Step4 内部结构 ──
+    E --> E1[await downloadZipBundlesAsync]
+    E1 --> E2[await loadSymbolConf]
+    E2 --> E3["Promise.all: 对象池初始化<br/>(symbol × 14 + trail × 6)"]
+    E3 --> E4["Promise.all: 特效对象池<br/>(WinTrail / MultiBall / Burst…)"]
+    E4 --> E5["Promise.all: Presenter 预加载<br/>(AnnounceBoard / JackpotBoard<br/>/ ResultBoard / CommonUI / MainGame…)"]
+
+    %% ── 样式 ──
+    classDef entry fill:#7aa2f7,stroke:#3d59a1,color:#1a1b26,font-weight:bold
+    classDef mainStep fill:#bb9af7,stroke:#7c3aed,color:#1a1b26
+    classDef detail fill:#e0af68,stroke:#b8860b,color:#1a1b26
+    classDef parallel fill:#9ece6a,stroke:#40a02b,color:#1a1b26,font-weight:bold
+    classDef exit fill:#f7768e,stroke:#d20f39,color:#1a1b26
+
+    class A entry
+    class B,C,D,E,F mainStep
+    class B1,B2,B3,C1,C2,C3,C4,E1,E2 detail
+    class E3,E4,E5 parallel
+    class G exit

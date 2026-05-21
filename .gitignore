@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Skill eval workspace artifacts (optional local runs)
+**/qc_cocos_auto_debug_workspace/

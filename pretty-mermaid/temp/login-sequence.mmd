@@ -1,0 +1,29 @@
+sequenceDiagram
+    autonumber
+    participant Client as 🖥️ 客户端
+    participant Cent as 🌐 CentSocket<br/>(中心服)
+    participant Game as 🎮 GameSocket<br/>(游戏服)
+
+    rect rgb(200, 220, 255)
+        Note over Client,Cent: 第一阶段 — 获取服务器列表
+        Client->>Cent: 连接中心服
+        Cent-->>Client: 返回游戏服务器列表
+        Client->>Cent: 断开连接
+    end
+
+    rect rgb(200, 220, 255)
+        Note over Client,Game: 第二阶段 — 认证与登录
+        Client->>Game: 连接游戏服
+        Client->>Game: 发送认证消息
+        Game-->>Client: ① AuthenRes (认证响应)
+        Game-->>Client: ② SlotEnterGameNotice (进入游戏)
+        Game-->>Client: ③ JpNoticeInfo (JP信息)
+        Game-->>Client: ④ BaseInfoBase (基础信息)
+        Game-->>Client: ⑤ BaseInfoNotice (扩展信息)
+    end
+
+    rect rgb(200, 220, 255)
+        Note over Client: 第三阶段 — 状态转换
+        Note over Client: 5个消息全部到达<br/>isLoggedIn = true
+        Client->>Client: StateTransitionCmd('goToGame')
+    end

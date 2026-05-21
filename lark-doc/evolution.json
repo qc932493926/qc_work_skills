@@ -1,0 +1,53 @@
+{
+  "last_updated": "2026-04-28T17:03:53",
+  "entries": [
+    {
+      "id": "exp_mermaid_whiteboard",
+      "type": "fix",
+      "content": "当 Markdown 中包含 Mermaid 图表时，不能将其转为文字描述。正确流程：(1) 在 markdown 中用 <whiteboard type=\"blank\"></whiteboard> 占位；(2) 用 docs +update --mode overwrite 写入文档，从返回的 data.board_tokens 获取白板 token；(3) 将每个 mermaid 代码写入临时 .mmd 文件；(4) 用 cat xxx.mmd | lark-cli whiteboard +update --whiteboard-token <token> --source - --input_format mermaid --overwrite --yes --as user 渲染到白板。注意 whiteboard +update 必须加 --yes 参数确认覆盖操作。",
+      "source": {
+        "conversation_id": "conv_20260428",
+        "timestamp": "2026-04-28T17:00:00",
+        "skill_version": "1.0.17"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-28T17:00:00"
+      },
+      "tags": ["mermaid", "whiteboard", "diagram", "overwrite", "board_tokens"]
+    },
+    {
+      "id": "exp_whiteboard_yes_flag",
+      "type": "fix",
+      "content": "lark-cli whiteboard +update 执行覆盖操作时，必须添加 --yes 参数，否则会报错 unsafe_operation_blocked: high-risk operation requires confirmation。",
+      "source": {
+        "conversation_id": "conv_20260428",
+        "timestamp": "2026-04-28T17:00:00",
+        "skill_version": "1.0.17"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-28T17:00:00"
+      },
+      "tags": ["whiteboard", "yes", "confirmation", "overwrite"]
+    },
+    {
+      "id": "exp_mermaid_to_whiteboard_workflow",
+      "type": "context",
+      "content": "完整流程：Markdown含Mermaid → 在mermaid位置插入<whiteboard type=\"blank\"></whiteboard> → docs +update写入 → 获取board_tokens → 为每个mermaid创建.mmd文件 → 用管道 cat xxx.mmd | lark-cli whiteboard +update --whiteboard-token <token> --source - --input_format mermaid --overwrite --yes --as user 逐个渲染。多个白板可并行执行。",
+      "source": {
+        "conversation_id": "conv_20260428",
+        "timestamp": "2026-04-28T17:00:00",
+        "skill_version": "1.0.17"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-28T17:00:00"
+      },
+      "tags": ["mermaid", "whiteboard", "workflow", "board_tokens", "parallel"]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+graph TD
+    %% ── 启动阶段 ──
+    A([game.scene 加载]) --> B[Main.onLoad]
+    B --> C[Main.start]
+    C --> D[扫描子节点 IFinalState 组件]
+    D --> E[创建 FSM StateMachine]
+    E --> F[/goto Launch/]
+
+    %% ── Launch 阶段 ──
+    subgraph Launch["🚀 Launch 阶段"]
+        direction TB
+        G[onEnterProcess] --> G1[1. loadNecessaryAssets]
+        G1 --> G2[2. loadURLQueryStringParams]
+        G2 --> G3[3. loadLanguage]
+        G3 --> G4[4. loadAssets]
+        G4 --> G5[5. AudioMgr 初始化]
+    end
+    F --> G
+    G5 --> H[/goToLogin/]
+
+    %% ── Login 阶段 ──
+    subgraph Login["🔐 Login 阶段"]
+        direction TB
+        I[onEnterProcess] --> I1[连接 CentSocket]
+        I1 --> I2[获取游戏服务器列表]
+        I2 --> I3[断开 CentSocket]
+        I3 --> I4[连接 GameSocket]
+        I4 --> I5[发送认证消息]
+        I5 --> I6{5个登录消息<br/>全部到达?}
+        I6 -->|否| I6
+    end
+    H --> I
+    I6 -->|是| J[/goToGame/]
+
+    %% ── Game 阶段 ──
+    subgraph Game["🎮 Game 阶段"]
+        direction TB
+        K[onEnterProcess] --> K1[显示 MainGamePresenter]
+        K1 --> K2[显示 CommonUIPresenter]
+        K2 --> K3[隐藏 CSS Splash Screen]
+        K3 --> K4[异步加载音效]
+        K4 --> K5[启动心跳 每30秒]
+    end
+    J --> K
+
+    %% ── 样式 ──
+    classDef entry fill:#7aa2f7,stroke:#3d59a1,color:#1a1b26,font-weight:bold
+    classDef process fill:#bb9af7,stroke:#7c3aed,color:#1a1b26
+    classDef decision fill:#f7768e,stroke:#d20f39,color:#1a1b26
+    classDef transition fill:#9ece6a,stroke:#40a02b,color:#1a1b26,font-style:italic
+    classDef phase fill:#1a1b26,stroke:#565f89,color:#c0caf5
+
+    class A entry
+    class B,C,D,E,G,G1,G2,G3,G4,G5,I,I1,I2,I3,I4,I5,K,K1,K2,K3,K4,K5 process
+    class I6 decision
+    class F,H,J transition
+    class Launch,Login,Game phase

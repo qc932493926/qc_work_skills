@@ -1,0 +1,85 @@
+{
+  "last_updated": "2026-04-27T16:30:00",
+  "entries": [
+    {
+      "id": "exp_001",
+      "type": "fix",
+      "content": "sequenceDiagram 中 rect rgb(26,27,38) 黑色背景在浅色主题下不可读，应使用浅色如 rgb(200,220,255) 或 rgb(230,240,255)。深色 rect 背景仅适用于深色主题（如 tokyo-night SVG 渲染），在 Markdown 原生渲染中会变成黑色块导致文字不可见。",
+      "source": {
+        "conversation_id": "2026-04-27-session",
+        "timestamp": "2026-04-27T16:00:00",
+        "skill_version": "1.0.0"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-27T16:00:00"
+      },
+      "tags": ["sequence", "rect", "background", "readability", "theme"]
+    },
+    {
+      "id": "exp_002",
+      "type": "preference",
+      "content": "大型流程图（超过 15 个节点）应拆分为多个小图，用文本箭头（如 `> StateTransitionCmd('goToLogin') ↓`）衔接，而非一个巨大的 mermaid 块。原因：大图在 GitHub/Typora/飞书中渲染缓慢且难以阅读，拆分后每个阶段独立清晰。",
+      "source": {
+        "conversation_id": "2026-04-27-session",
+        "timestamp": "2026-04-27T16:00:00",
+        "skill_version": "1.0.0"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-27T16:00:00"
+      },
+      "tags": ["flowchart", "split", "large-diagram", "readability"]
+    },
+    {
+      "id": "exp_003",
+      "type": "fix",
+      "content": "编辑包含 Mermaid 图表的 Markdown 文件时，必须保留已有的图片引用（![alt](path)）。误删图片引用会导致文档内容丢失，且无法从 git 恢复（尤其是未提交的新文件）。",
+      "source": {
+        "conversation_id": "2026-04-27-session",
+        "timestamp": "2026-04-27T16:00:00",
+        "skill_version": "1.0.0"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-27T16:00:00"
+      },
+      "tags": ["markdown", "images", "safety", "edit"]
+    },
+    {
+      "id": "exp_004",
+      "type": "context",
+      "content": "Windows 环境下 beautiful-mermaid 的 render.mjs 需要使用相对路径（如 ./temp/diagram.mmd），绝对路径（如 C:/xxx）会导致 ESM loader 报错 'Only URLs with a scheme in: file, data, and node are supported'。",
+      "source": {
+        "conversation_id": "2026-04-27-session",
+        "timestamp": "2026-04-27T16:00:00",
+        "skill_version": "1.0.0"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-27T16:00:00"
+      },
+      "tags": ["windows", "path", "esm", "render"]
+    },
+    {
+      "id": "exp_005",
+      "type": "fix",
+      "content": "绘制代码流程的 Mermaid 图时，必须先阅读实际代码确认调用方式（顺序 await / 同步 / Promise.all 并行），不能凭推测画图。对于有内部并行的步骤，应展开子图展示 Promise.all 结构，并标注调用方式（await/同步/并行）。",
+      "source": {
+        "conversation_id": "2026-04-27-session",
+        "timestamp": "2026-04-27T16:30:00",
+        "skill_version": "1.0.0"
+      },
+      "validation": {
+        "status": "verified",
+        "confirmed_count": 1,
+        "last_confirmed": "2026-04-27T16:30:00"
+      },
+      "tags": ["flowchart", "async", "promise", "accuracy", "code-verification"]
+    }
+  ]
+}

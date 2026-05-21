@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 337.05 2315.4" width="337.05" height="2315.4" style="--bg:#1a1b26;--fg:#a9b1d6;--line:#3d59a1;--accent:#7aa2f7;--muted:#565f89;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 30%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="4.8" refX="8" refY="2.4" orient="auto">
+    <polygon points="0 0, 8 2.4, 0 4.8" fill="var(--_arrow)" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="4.8" refX="0" refY="2.4" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.4, 8 4.8" fill="var(--_arrow)" />
+  </marker>
+</defs>
+<rect x="40" y="460" width="257.05" height="476" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+<rect x="40" y="460" width="257.05" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="52" y="474" dy="0.35em" font-size="12" font-weight="600" fill="var(--_text-sec)">&quot;🚀 Launch 阶段&quot;</text>
+<rect x="49.465" y="1016" width="238.12" height="686.4000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+<rect x="49.465" y="1016" width="238.12" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="61.465" y="1030" dy="0.35em" font-size="12" font-weight="600" fill="var(--_text-sec)">&quot;🔐 Login 阶段&quot;</text>
+<rect x="65.025" y="1799.4" width="207" height="476" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+<rect x="65.025" y="1799.4" width="207" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+<text x="77.025" y="1813.4" dy="0.35em" font-size="12" font-weight="600" fill="var(--_text-sec)">&quot;🎮 Game 阶段&quot;</text>
+<polyline points="168.525,76 168.525,116" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,152 168.525,192" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,228 168.525,268" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,304 168.525,344" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,380 168.525,420" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,456 168.525,526" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,906 168.525,976" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,1012 168.525,1082 150.66500000000002,1082" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1605.2 150.66500000000002,1759.4 168.525,1759.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,1795.4 168.525,1865.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,544 168.525,584" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,620 168.525,660" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,696 168.525,736" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,772 168.525,812" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,848 168.525,888" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1100 150.66500000000002,1140" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1176 150.66500000000002,1216" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1252 150.66500000000002,1292" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1328 150.66500000000002,1368" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1404 150.66500000000002,1444" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="150.66500000000002,1480 150.66500000000002,1520" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="197.58699957814807,1566.9219995781482 197.58699957814807,1520 259.91499999999996,1520 259.91499999999996,1605.2 264.725,1605.2 264.725,1690.4 255.105,1690.4 255.105,1643.478000421852 197.58699957814807,1643.478000421852" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,1883.4 168.525,1923.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,1959.4 168.525,1999.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,2035.4 168.525,2075.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,2111.4 168.525,2151.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<polyline points="168.525,2187.4 168.525,2227.4" fill="none" stroke="var(--_line)" stroke-width="0.75" marker-end="url(#arrowhead)" />
+<rect x="157.66500000000002" y="1717.4" width="21.72" height="27" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="0.5" />
+<text x="168.525" y="1730.9" text-anchor="middle" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">是</text>
+<rect x="253.865" y="1591.7" width="21.72" height="27" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="0.5" />
+<text x="264.725" y="1605.2" text-anchor="middle" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-muted)">否</text>
+<rect x="106.05000000000001" y="40" width="124.95" height="36" rx="18" ry="18" fill="#7aa2f7" stroke="#3d59a1" stroke-width="0.75" />
+<rect x="113.2" y="116" width="110.65" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="116.775" y="192" width="103.5" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="81.025" y="268" width="175" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="84.6" y="344" width="167.85000000000002" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="106.05000000000001" y="420" width="124.95" height="36" rx="0" ry="0" fill="#9ece6a" stroke="#40a02b" stroke-width="0.75" />
+<rect x="113.2" y="976" width="110.65" height="36" rx="0" ry="0" fill="#9ece6a" stroke="#40a02b" stroke-width="0.75" />
+<rect x="116.775" y="1759.4" width="103.5" height="36" rx="0" ry="0" fill="#9ece6a" stroke="#40a02b" stroke-width="0.75" />
+<rect x="102.475" y="508" width="132.10000000000002" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="73.875" y="584" width="189.3" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="56" y="660" width="225.05" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="98.9" y="736" width="139.25" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="106.05000000000001" y="812" width="124.95" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="98.9" y="888" width="139.25" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="84.615" y="1064" width="132.10000000000002" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="88.19" y="1140" width="124.95" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="102.49000000000001" y="1216" width="96.35000000000001" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="88.19" y="1292" width="124.95" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="88.19" y="1368" width="124.95" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="113.215" y="1444" width="74.9" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<polygon points="150.66500000000002,1520 235.865,1605.2 150.66500000000002,1690.4 65.46500000000002,1605.2" fill="#f7768e" stroke="#d20f39" stroke-width="0.75" />
+<rect x="102.475" y="1847.4" width="132.10000000000002" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="81.025" y="1923.4" width="175" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="81.025" y="1999.4" width="175" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="81.025" y="2075.4" width="175" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="131.075" y="2151.4" width="74.9" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<rect x="120.35" y="2227.4" width="96.35000000000001" height="36" rx="0" ry="0" fill="#bb9af7" stroke="#7c3aed" stroke-width="0.75" />
+<text x="168.525" y="58" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">game.scene 加载</text>
+<text x="168.525" y="134" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">Main.onLoad</text>
+<text x="168.525" y="210" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">Main.start</text>
+<text x="168.525" y="286" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">扫描子节点 IFinalState 组件</text>
+<text x="168.525" y="362" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">创建 FSM StateMachine</text>
+<text x="168.525" y="438" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">/goto Launch/</text>
+<text x="168.525" y="994" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">/goToLogin/</text>
+<text x="168.525" y="1777.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">/goToGame/</text>
+<text x="168.525" y="526" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">onEnterProcess</text>
+<text x="168.525" y="602" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">1. loadNecessaryAssets</text>
+<text x="168.525" y="678" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">2. loadURLQueryStringParams</text>
+<text x="168.525" y="754" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">3. loadLanguage</text>
+<text x="168.525" y="830" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">4. loadAssets</text>
+<text x="168.525" y="906" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">5. AudioMgr 初始化</text>
+<text x="150.66500000000002" y="1082" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">onEnterProcess</text>
+<text x="150.665" y="1158" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">连接 CentSocket</text>
+<text x="150.66500000000002" y="1234" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">获取游戏服务器列表</text>
+<text x="150.665" y="1310" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">断开 CentSocket</text>
+<text x="150.665" y="1386" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">连接 GameSocket</text>
+<text x="150.66500000000002" y="1462" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">发送认证消息</text>
+<text x="150.66500000000002" y="1605.2" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">5个登录消息&lt;br/&gt;全部到达?</text>
+<text x="168.525" y="1865.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">onEnterProcess</text>
+<text x="168.525" y="1941.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">显示 MainGamePresenter</text>
+<text x="168.525" y="2017.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">显示 CommonUIPresenter</text>
+<text x="168.525" y="2093.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">隐藏 CSS Splash Screen</text>
+<text x="168.52499999999998" y="2169.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">异步加载音效</text>
+<text x="168.525" y="2245.4" text-anchor="middle" dy="0.35em" font-size="13" font-weight="500" fill="#1a1b26">启动心跳 每30秒</text>
+</svg>
