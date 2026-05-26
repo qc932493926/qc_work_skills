@@ -1,6 +1,6 @@
 ---
 name: skill-creator
-description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
+description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy. For QC team workflows, always write new skills to %USERPROFILE%\.agents\skills\<skill-name>\ (canonical source), then expose via a symlink in %USERPROFILE%\.claude\skills\<skill-name>\ — never copy skill files directly into .claude\skills. Use this skill whenever the user asks to create, package, or install a new agent skill in the .agents directory.
 ---
 
 # Skill Creator
@@ -43,6 +43,32 @@ It's OK to briefly explain terms if you're in doubt, and feel free to clarify te
 ---
 
 ## Creating a skill
+
+### QC 技能发布规范
+
+本团队技能的**唯一实体目录**为 `%USERPROFILE%\.agents\skills\`。创建或更新技能时按以下步骤执行：
+
+| 步骤 | 动作 |
+|------|------|
+| 1 | 在 `C:\Users\qinchao\.agents\skills\<skill-name>\` 创建 `SKILL.md`，可选 `references/`、`assets/`、`scripts/`、`evals/` |
+| 2 | 校验 frontmatter：`name`（kebab-case）、`description`（含 WHAT + WHEN，略偏 pushy 以防 undertrigger） |
+| 3 | 在 `C:\Users\qinchao\.claude\skills\` 创建指向步骤 1 目录的符号链接（禁止复制实体文件到此目录） |
+| 4 | 确认 Cursor / Claude 的 `available_skills` 能发现该技能 |
+| 5 | （可选）`python -m scripts.package_skill <skill-path>` 打包为 `.skill` 文件 |
+
+**Windows 符号链接命令**（优先 SymbolicLink，失败则用目录联结）：
+
+```powershell
+New-Item -ItemType SymbolicLink `
+  -Path "$env:USERPROFILE\.claude\skills\<skill-name>" `
+  -Target "$env:USERPROFILE\.agents\skills\<skill-name>"
+```
+
+```cmd
+mklink /J "%USERPROFILE%\.claude\skills\<skill-name>" "%USERPROFILE%\.agents\skills\<skill-name>"
+```
+
+`skill-creator` 自身已通过 symlink 指向 `.agents\skills\skill-creator`；修改实体目录下的文件即可同步到 `.claude\skills`。
 
 ### Capture Intent
 
