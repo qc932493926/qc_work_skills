@@ -1,32 +1,28 @@
-# qc_work_skills
+# Skills 目录说明
 
-QC 团队自研与日常使用的 Agent Skills 集合（Cocos Slot、协议生成、调试、技能生命周期等）。
+本目录（`%USERPROFILE%\.claude\skills\`）用于 **Agent 发现技能**，不存放实体文件。
 
-## 自研技能（`author: qc`）
+## 规范
 
-| 目录 | 说明 |
-|------|------|
-| `qc_cocos_protocol_gen` | 根据协议文档生成/更新 TS 协议代码 |
-| `qc_slot_protocol_logger` | 协议收发 `[qc_test]` 日志打桩 |
-| `qc_cocos_auto_debug` | Cocos 自动化调试闭环 |
-| `qc_cocos_game_debug` | Cocos 调试（Agent/Chrome 配置） |
-| `qc_cocos_creator_3x_cn` | Cocos Creator 3.8 开发指导 |
-| `qc_enforcing_typescript_standards` | TypeScript 项目规范 |
-| `qc_typescript_code_review` | TypeScript Code Review |
-| `qc_frontend_async_best_practices` | 异步性能最佳实践 |
-| `qc_skill_evolution_manager` | 技能经验沉淀与进化 |
-| `qc_skill_manager` | GitHub 技能版本管理 |
-| `qc_github_to_skills` | GitHub 仓库转 Skill |
-| `qc_save_lessons` | 对话经验保存 |
+- **实体目录（唯一来源）**：`C:\Users\qinchao\.agents\skills\<skill-name>\`
+- **本目录**：每个技能应为指向 `.agents\skills\<skill-name>` 的 **符号链接** 或目录联结（Junction）
+- **禁止**：直接在本目录复制/新建完整的技能实体（会导致与 `.agents` 分叉）
 
-## 安装
+## 新增技能
 
-将本仓库克隆或复制到 Agent 技能目录，例如：
+1. 在 `.agents\skills\<skill-name>\` 编写 `SKILL.md`
+2. 创建 symlink：
 
-`%USERPROFILE%\.agents\skills\`
+```powershell
+New-Item -ItemType SymbolicLink `
+  -Path "$env:USERPROFILE\.claude\skills\<skill-name>" `
+  -Target "$env:USERPROFILE\.agents\skills\<skill-name>"
+```
 
-各技能子目录需保持 `qc_<name>/SKILL.md` 结构。
+若 SymbolicLink 权限不足：
 
-## 仓库
+```cmd
+mklink /J "%USERPROFILE%\.claude\skills\<skill-name>" "%USERPROFILE%\.agents\skills\<skill-name>"
+```
 
-https://github.com/qc932493926/qc_work_skills
+详见 `skill-creator` 技能中的「QC 技能发布规范」章节。
